@@ -1,4 +1,5 @@
 
+
 # WebNavigator: Global Web Navigation via Interaction Graph Retrieval
 
 <p align="center">
@@ -106,7 +107,7 @@ Please download the released files from [Jimzhang324/webNavigator](https://huggi
     python browser_env/auto_login.py --env_name webarena_test
     ```
 - To run the evaluation script:
-  - Open `run/webarena/run_webnavigator-parallel-all-gpt4o.sh` and find the line with `browser_env/auto_login.py --env_name ...`. Change only the `env_name` to your desired value, for example:
+  - Open `run/webarena/run_webnavigator-parallel-all-claude.sh` and find the line with `browser_env/auto_login.py --env_name ...`. Change only the `env_name` to your desired value, for example:
     ```bash
     source run/env
     python browser_env/auto_login.py --env_name webarena_test
@@ -114,7 +115,7 @@ Please download the released files from [Jimzhang324/webNavigator](https://huggi
   - You do not need to modify any other commands. Just make sure you use the same `env_name` for both `auto_login` and `generate_test_data` steps.
   - run bash file in project root path
     ```bash
-    bash run/webarena/run_webnavigator-parallel-all-gpt4o.sh
+    bash run/webarena/run_webnavigator-parallel-all-claude.sh
     ```
 
 ## <a id="trajectory-results"></a> 📈 Trajectory results
