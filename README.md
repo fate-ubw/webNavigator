@@ -1,5 +1,5 @@
 
-# WebNavigator: Global Web Navigation via Interaction Graph Retrieval
+# WebNavigator: Global Web Navigation via Interaction Graph Retrieval（NeurIPS2026）
 
 <p align="center">
   <a href="https://arxiv.org/abs/2603.20366"><img src="https://img.shields.io/badge/arXiv-Paper-b31b1b?logo=arxiv" alt="arXiv"/></a>
